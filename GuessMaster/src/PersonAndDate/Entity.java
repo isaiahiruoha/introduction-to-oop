@@ -1,4 +1,4 @@
-// Isaiah Iruoha (20346489) 
+// Isaiah Iruoha
 
 package PersonAndDate;
 
